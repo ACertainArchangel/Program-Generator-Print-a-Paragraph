@@ -1,3 +1,5 @@
+For https://codegolf.stackexchange.com/questions/283424/program-generator-print-a-paragraph.
+
 ### Objective
 Your challenge is to write a program that, given a paragraph from a book, will output *another* program that prints out that paragraph. (See my example program in an answer)
 
